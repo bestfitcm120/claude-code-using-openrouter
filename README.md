@@ -1,8 +1,6 @@
 # claude-code-using-openrouter
----
 
 # Install Claude code
----
 > **check with [Claude code](https://code.claude.com/docs/en/overview) if the links aren't working** 
 
 **linux,wsl,macos**
@@ -24,7 +22,7 @@ curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del in
 ```
 
 # Setup the env variables 
----
+
 ```shell
 # Open your shell profile in nano
 # nano ~/.zshrc # for zsh
@@ -54,6 +52,6 @@ $env:ANTHROPIC_API_KEY = "" # Explicitly empty
 ```
 
 # Run Claude
----
+
 Test with `/status` within Claude
 
